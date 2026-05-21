@@ -1,41 +1,48 @@
 <div align="center">
 
-# Finn Conradt
-
-**Schüler · Ahnatal-Schule Vellmar · Hessen**
+```
+██████╗ ███████╗██╗   ██╗███████╗██╗      ██████╗ ██████╗ ███████╗██████╗
+██╔══██╗██╔════╝██║   ██║██╔════╝██║     ██╔═══██╗██╔══██╗██╔════╝██╔══██╗
+██║  ██║█████╗  ██║   ██║█████╗  ██║     ██║   ██║██████╔╝█████╗  ██████╔╝
+██║  ██║██╔══╝  ╚██╗ ██╔╝██╔══╝  ██║     ██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗
+██████╔╝███████╗ ╚████╔╝ ███████╗███████╗╚██████╔╝██║     ███████╗██║  ██║
+╚═════╝ ╚══════╝  ╚═══╝  ╚══════╝╚══════╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝
+```
 
 </div>
 
 ---
 
-### Über mich
+```bash
+$ whoami
+> Finn Conradt — Schüler & angehender Informatiker
 
-```yaml
-name:     Finn Conradt
-location: Hessen, Deutschland
-school:   Ahnatal-Schule Vellmar
-status:   Programmieren lernen
+$ cat info.txt
+> Ahnatal-Schule Vellmar | Hessen | Programmieren lernen
 ```
 
 ---
 
-### Was ich lerne
+### Stack & Tools
 
-<img src="https://img.shields.io/badge/Beginner-Programmieren-4caf50?style=flat-square&logo=code&logoColor=white" />
-<img src="https://img.shields.io/badge/Standort-Hessen-2e7d32?style=flat-square&logo=google-maps&logoColor=white" />
-<img src="https://img.shields.io/badge/Schule-Ahnatal--Schule Vellmar-1565c0?style=flat-square&logo=graduation-cap&logoColor=white" />
+<img src="https://img.shields.io/badge/Status-In%20Ausbildung-22c55e?style=flat-square&logo=bookopen&logoColor=white" />
+<img src="https://img.shields.io/badge/Focus-Informatik-3b82f6?style=flat-square&logo=terminal&logoColor=white" />
+<img src="https://img.shields.io/badge/Location-Hessen-16a34a?style=flat-square&logo=googlemaps&logoColor=white" />
 
 ---
 
 ### Aktuell
 
-- Ich bin Schüler an der **Ahnatal-Schule Vellmar** in Hessen
-- Ich lerne gerade **Programmieren** und arbeite an ersten eigenen Projekten
+```
+[ LERNEN     ] Grundlagen der Programmierung
+[ ERKUNDEN   ] Erste eigene Projekte
+[ ZIEL       ] Softwareentwicklung & Informatik
+```
 
 ---
 
 <div align="center">
 
-*„Jeder Experte war einmal ein Anfänger."*
+`// every expert was once a beginner`
 
 </div>
