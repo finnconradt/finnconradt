@@ -1,48 +1,32 @@
-<div align="center">
+# Finn Conradt
 
-```
-██████╗ ███████╗██╗   ██╗███████╗██╗      ██████╗ ██████╗ ███████╗██████╗
-██╔══██╗██╔════╝██║   ██║██╔════╝██║     ██╔═══██╗██╔══██╗██╔════╝██╔══██╗
-██║  ██║█████╗  ██║   ██║█████╗  ██║     ██║   ██║██████╔╝█████╗  ██████╔╝
-██║  ██║██╔══╝  ╚██╗ ██╔╝██╔══╝  ██║     ██║   ██║██╔═══╝ ██╔══╝  ██╔══██╗
-██████╔╝███████╗ ╚████╔╝ ███████╗███████╗╚██████╔╝██║     ███████╗██║  ██║
-╚═════╝ ╚══════╝  ╚═══╝  ╚══════╝╚══════╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝
-```
-
-</div>
+Schüler an der Ahnatal-Schule Vellmar · Hessen · Programmieren lernen
 
 ---
 
-```bash
-$ whoami
-> Finn Conradt — Schüler & angehender Informatiker
+**Über mich**
 
-$ cat info.txt
-> Ahnatal-Schule Vellmar | Hessen | Programmieren lernen
-```
+Ich bin Schüler und bringe mir gerade das Programmieren bei. Hier dokumentiere ich meine ersten Schritte in der Softwareentwicklung.
 
 ---
 
-### Stack & Tools
+**Status**
 
-<img src="https://img.shields.io/badge/Status-In%20Ausbildung-22c55e?style=flat-square&logo=bookopen&logoColor=white" />
-<img src="https://img.shields.io/badge/Focus-Informatik-3b82f6?style=flat-square&logo=terminal&logoColor=white" />
-<img src="https://img.shields.io/badge/Location-Hessen-16a34a?style=flat-square&logo=googlemaps&logoColor=white" />
-
----
-
-### Aktuell
-
-```
-[ LERNEN     ] Grundlagen der Programmierung
-[ ERKUNDEN   ] Erste eigene Projekte
-[ ZIEL       ] Softwareentwicklung & Informatik
-```
+| | |
+|---|---|
+| Schule | Ahnatal-Schule Vellmar |
+| Standort | Hessen |
+| Fokus | Grundlagen der Programmierung |
+| Ziel | Softwareentwicklung / Informatik |
 
 ---
 
-<div align="center">
+**Aktuell am Lernen**
 
-`// every expert was once a beginner`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-</div>
+---
+
+*Every expert was once a beginner.*
